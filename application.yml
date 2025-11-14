@@ -1,0 +1,7 @@
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://gitlab.com/yourname/config-repo.git
+          username: your_gitlab_username
